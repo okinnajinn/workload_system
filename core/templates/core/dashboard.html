@@ -1,0 +1,44 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<h2 class="mb-4">Общая статистика</h2>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Всего преподавателей</h5>
+                <p class="card-text display-4">{{ total_teachers }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-success mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Норма загрузки</h5>
+                <p class="card-text display-4">{{ normal }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-warning mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Недогрузка</h5>
+                <p class="card-text display-4">{{ underloaded }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-4">
+        <div class="card text-white bg-danger mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Перегрузка</h5>
+                <p class="card-text display-4">{{ overloaded }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
